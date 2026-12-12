@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090909" />
+  <title>SAHAPHAN — United as One</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <a class="brand" href="#"><span class="brand-mark">S</span><span>SAHAPHAN</span></a>
+      <button id="adminOpen" class="ghost-btn">ADMIN LOGIN</button>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="eyebrow"><span class="dot"></span> OFFICIAL MEMBER DIRECTORY</div>
+        <h1>SAHA<span>PHAN</span></h1>
+        <p class="tagline">UNITED AS ONE.</p>
+        <p class="intro">หนึ่งชื่อ หนึ่งสายสัมพันธ์ รวมกันเป็นหนึ่งเดียว</p>
+        <div class="hero-line"></div>
+        <div class="stats"><div><strong id="memberCount">0</strong><span>MEMBERS</span></div><div><strong>EST.</strong><span>SAHAPHAN</span></div><div><strong>ONE</strong><span>UNITED</span></div></div>
+      </section>
+      <section class="directory">
+        <div class="section-head"><div><div class="eyebrow">THE PEOPLE</div><h2>MEMBER <span>LIST</span></h2></div><div class="section-note">SAHAPHAN COMMUNITY</div></div>
+        <div id="memberGrid" class="member-grid"><div class="empty">กำลังโหลดรายชื่อสมาชิก...</div></div>
+      </section>
+    </main>
+    <footer><span>SAHAPHAN © <span id="year"></span></span><span>UNITED AS ONE.</span></footer>
+  </div>
+
+  <div id="adminModal" class="modal hidden">
+    <div class="modal-card">
+      <button id="closeModal" class="close" aria-label="ปิด">×</button>
+      <div class="eyebrow">CONTROL PANEL</div>
+      <h2>ADMIN <span>ACCESS</span></h2>
+      <div id="authArea">
+        <p class="muted">เข้าสู่ระบบด้วยอีเมลแอดมิน</p>
+        <input id="email" type="email" placeholder="อีเมล" autocomplete="username">
+        <input id="password" type="password" placeholder="รหัสผ่าน" autocomplete="current-password">
+        <button id="loginBtn" class="primary-btn">เข้าสู่ระบบ</button>
+      </div>
+      <div id="manageArea" class="hidden">
+        <p class="muted">เพิ่มสมาชิกใหม่ หรือแก้ไข/ลบรายชื่อเดิม</p>
+        <input id="memberName" placeholder="ชื่อสมาชิก">
+        <input id="memberRole" placeholder="ตำแหน่ง / ยศ เช่น FOUNDER">
+        <input id="memberImage" placeholder="ลิงก์รูปโปรไฟล์ (URL)">
+        <input id="memberBio" placeholder="คำแนะนำตัวสั้น ๆ">
+        <button id="saveMember" class="primary-btn">บันทึกสมาชิก</button>
+        <button id="logoutBtn" class="ghost-btn full">ออกจากระบบ</button>
+        <div id="adminMembers" class="admin-members"></div>
+      </div>
+      <p id="message" class="message"></p>
+    </div>
+  </div>
+  <script type="module" src="/src.js"></script>
+</body>
+</html>
