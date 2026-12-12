@@ -2,7 +2,7 @@ import { createClient } from '@supabase/supabase-js';
 import './style.css';
 
 // ใส่ค่า Project URL และ anon/publishable key จาก Supabase ที่นี่
-const SUPABASE_URL = 'ใส่_SUPABASE_PROJECT_URL';
+const SUPABASE_URL = 'sb_secret_5amJtm0RDnUhlBDAvijU-A_g-CFA9dU';
 const SUPABASE_ANON_KEY = 'ใส่_SUPABASE_ANON_KEY';
 const configured = SUPABASE_URL.startsWith('https://') && !SUPABASE_URL.includes('ใส่_')
   && SUPABASE_ANON_KEY && !SUPABASE_ANON_KEY.includes('ใส่_');
